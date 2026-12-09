@@ -1,0 +1,897 @@
+
+<html lang="ja" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>宮本 祐大朗 | Film &amp; Creative Portfolio</title>
+    <meta name="description" content="明治学院大学 シネマ研究会にて自主映画を制作する宮本 祐大朗のポートフォリオ。監督・脚本・撮影・編集を手掛けた映像作品と広告クリエイティブへの想いを掲載しています。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="宮本 祐大朗 | Film &amp; Creative Portfolio" />
+    <meta property="og:description" content="自主映画制作（監督・脚本・撮影・編集）と広告クリエイティブへの想いをまとめたポートフォリオサイト。" />
+    <meta property="og:url" id="ogUrlMeta" content="" />
+    <link rel="canonical" id="canonicalLink" href="" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'Inter', 'sans-serif'],
+                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+                    },
+                    colors: {
+                        cinema: {
+                            bg: '#0b0b0d',
+                            card: '#131317',
+                            border: '#24242b',
+                            silver: '#a1a1aa',
+                            gold: '#d4af37',
+                            goldLight: '#e6c65c'
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        body {
+            background-color: #0b0b0d;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        .reveal {
+            opacity: 1;
+            transform: translateY(0);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+    </style>
+</head>
+<body class="bg-cinema-bg text-white antialiased selection:bg-cinema-gold selection:text-black">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="sticky top-0 z-40 bg-cinema-bg/85 backdrop-blur-md border-b border-cinema-border/80">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#top" class="font-mono text-xs sm:text-sm tracking-[0.2em] text-white hover:text-cinema-gold transition-colors">
+                YUTARO MIYAMOTO
+            </a>
+            <nav class="flex items-center gap-6 text-xs font-mono tracking-wider text-cinema-silver">
+                <a href="#works" class="hover:text-cinema-gold transition-colors">WORKS</a>
+                <a href="#about" class="hover:text-cinema-gold transition-colors">ABOUT</a>
+                <a href="#contact" class="hover:text-cinema-gold transition-colors">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="top" class="pt-20 pb-24 sm:pt-28 sm:pb-32 px-6 max-w-6xl mx-auto">
+        <p class="font-mono text-xs tracking-[0.28em] text-cinema-gold mb-4">
+            DIRECTOR / SCREENWRITER / CINEMATOGRAPHER / EDITOR
+        </p>
+        <h1 class="text-4xl sm:text-6xl font-bold tracking-tight leading-tight mb-6">
+            人の心を動かし、<br class="hidden sm:inline" />
+            余韻を残す映像をつくる。
+        </h1>
+        <p class="text-sm sm:text-base text-cinema-silver leading-relaxed max-w-2xl mb-10">
+            明治学院大学 シネマ研究会にて自主映画を制作する宮本 祐大朗のポートフォリオです。企画・脚本から撮影・編集まで一貫して手掛けた映像作品と、広告クリエイティブへの想いをまとめています。
+        </p>
+        <div class="flex flex-wrap items-center gap-4">
+            <a href="#works"
+               class="px-6 py-3 rounded-sm bg-cinema-gold text-black font-mono text-xs font-semibold tracking-wider hover:bg-cinema-goldLight transition-colors">
+                VIEW WORKS (07)
+            </a>
+            <a href="#about"
+               class="px-6 py-3 rounded-sm border border-cinema-border font-mono text-xs text-white hover:border-cinema-gold/60 hover:text-cinema-gold transition-colors">
+                ABOUT ME
+            </a>
+        </div>
+    </section>
+
+    <!-- WORKS SECTION（全7作品） -->
+    <section id="works" class="py-20 sm:py-28 px-6 max-w-6xl mx-auto border-t border-cinema-border/60">
+        <div class="mb-12 reveal">
+            <p class="font-mono text-xs tracking-[0.25em] text-cinema-gold mb-2">SELECTED WORKS</p>
+            <h2 class="text-2xl sm:text-4xl font-bold tracking-tight">映像作品一覧</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+
+            <!-- 01. そっと深呼吸 (2025) -->
+            <article onclick="openWorkModal('breath')" role="button" tabindex="0"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openWorkModal('breath');}"
+                     class="group cursor-pointer rounded-sm bg-cinema-card border border-cinema-border hover:border-cinema-gold/60 transition-all duration-300 overflow-hidden reveal flex flex-col">
+                <div class="relative aspect-video w-full overflow-hidden bg-black">
+                    <img src="https://img.youtube.com/vi/Alq1Uq5TOaE/maxresdefault.jpg"
+                         onerror="this.onerror=null;this.src='https://img.youtube.com/vi/Alq1Uq5TOaE/hqdefault.jpg';"
+                         alt="そっと深呼吸 サムネイル"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <div class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-black/80 backdrop-blur-sm border border-white/15 font-mono text-[11px] text-cinema-gold">
+                        01 / 2025
+                    </div>
+                    <div class="absolute top-3 right-3 px-2.5 py-1 rounded-sm bg-cinema-gold text-black font-mono text-[10px] font-bold tracking-wider">
+                        MOVIE
+                    </div>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold tracking-tight group-hover:text-cinema-gold transition-colors mb-2">
+                            そっと深呼吸
+                        </h3>
+                        <p class="text-xs font-mono text-cinema-silver mb-3">
+                            監督・脚本・撮影・編集
+                        </p>
+                        <p class="text-sm text-cinema-silver leading-relaxed line-clamp-2">
+                            張り詰めた日常の中で、立ち止まり息を整える瞬間の静かな変化を描いたショート作品。
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-cinema-border/70 flex items-center justify-between text-xs font-mono text-cinema-gold">
+                        <span>WATCH &amp; DETAILS</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 02. ある日 (2026) -->
+            <article onclick="openWorkModal('oneday')" role="button" tabindex="0"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openWorkModal('oneday');}"
+                     class="group cursor-pointer rounded-sm bg-cinema-card border border-cinema-border hover:border-cinema-gold/60 transition-all duration-300 overflow-hidden reveal flex flex-col">
+                <div class="relative aspect-video w-full overflow-hidden bg-black">
+                    <img src="https://img.youtube.com/vi/F_2Tp23YvRg/maxresdefault.jpg"
+                         onerror="this.onerror=null;this.src='https://img.youtube.com/vi/F_2Tp23YvRg/hqdefault.jpg';"
+                         alt="ある日 サムネイル"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <div class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-black/80 backdrop-blur-sm border border-white/15 font-mono text-[11px] text-cinema-gold">
+                        02 / 2026
+                    </div>
+                    <div class="absolute top-3 right-3 px-2.5 py-1 rounded-sm bg-cinema-gold text-black font-mono text-[10px] font-bold tracking-wider">
+                        MOVIE
+                    </div>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold tracking-tight group-hover:text-cinema-gold transition-colors mb-2">
+                            ある日
+                        </h3>
+                        <p class="text-xs font-mono text-cinema-silver mb-3">
+                            監督・脚本・撮影・編集
+                        </p>
+                        <p class="text-sm text-cinema-silver leading-relaxed line-clamp-2">
+                            何気ない一日をきっかけに交錯する心の揺れ動きを、自然光と余白のあるカット割りで紡いだ作品。
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-cinema-border/70 flex items-center justify-between text-xs font-mono text-cinema-gold">
+                        <span>WATCH &amp; DETAILS</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 03. いうべき？ (2026) -->
+            <article onclick="openWorkModal('shouldisay')" role="button" tabindex="0"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openWorkModal('shouldisay');}"
+                     class="group cursor-pointer rounded-sm bg-cinema-card border border-cinema-border hover:border-cinema-gold/60 transition-all duration-300 overflow-hidden reveal flex flex-col">
+                <div class="relative aspect-video w-full overflow-hidden bg-black">
+                    <img src="https://img.youtube.com/vi/nMEjG2AC5cc/maxresdefault.jpg"
+                         onerror="this.onerror=null;this.src='https://img.youtube.com/vi/nMEjG2AC5cc/hqdefault.jpg';"
+                         alt="いうべき？ サムネイル"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <div class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-black/80 backdrop-blur-sm border border-white/15 font-mono text-[11px] text-cinema-gold">
+                        03 / 2026
+                    </div>
+                    <div class="absolute top-3 right-3 px-2.5 py-1 rounded-sm bg-cinema-gold text-black font-mono text-[10px] font-bold tracking-wider">
+                        MOVIE
+                    </div>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold tracking-tight group-hover:text-cinema-gold transition-colors mb-2">
+                            いうべき？
+                        </h3>
+                        <p class="text-xs font-mono text-cinema-silver mb-3">
+                            監督・脚本・撮影・編集
+                        </p>
+                        <p class="text-sm text-cinema-silver leading-relaxed line-clamp-2">
+                            伝えるか、飲み込むか。言葉にする直前の逡巡と緊張感を、視線や間の取り方で描き出した作品。
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-cinema-border/70 flex items-center justify-between text-xs font-mono text-cinema-gold">
+                        <span>WATCH &amp; DETAILS</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 04. 帰り道 (2025) -->
+            <article onclick="openWorkModal('wayhome')" role="button" tabindex="0"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openWorkModal('wayhome');}"
+                     class="group cursor-pointer rounded-sm bg-cinema-card border border-cinema-border hover:border-cinema-gold/60 transition-all duration-300 overflow-hidden reveal flex flex-col">
+                <div class="relative aspect-video w-full overflow-hidden bg-black">
+                    <img src="https://img.youtube.com/vi/sDb3y1pw67E/maxresdefault.jpg"
+                         onerror="this.onerror=null;this.src='https://img.youtube.com/vi/sDb3y1pw67E/hqdefault.jpg';"
+                         alt="帰り道 サムネイル"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <div class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-black/80 backdrop-blur-sm border border-white/15 font-mono text-[11px] text-cinema-gold">
+                        04 / 2025
+                    </div>
+                    <div class="absolute top-3 right-3 px-2.5 py-1 rounded-sm bg-cinema-gold text-black font-mono text-[10px] font-bold tracking-wider">
+                        MOVIE
+                    </div>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold tracking-tight group-hover:text-cinema-gold transition-colors mb-2">
+                            帰り道
+                        </h3>
+                        <p class="text-xs font-mono text-cinema-silver mb-3">
+                            監督・脚本・撮影・編集
+                        </p>
+                        <p class="text-sm text-cinema-silver leading-relaxed line-clamp-2">
+                            一日の終わり、家路につく時間の中で本音や温度がほどけていく情景を丁寧に追った作品。
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-cinema-border/70 flex items-center justify-between text-xs font-mono text-cinema-gold">
+                        <span>WATCH &amp; DETAILS</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 05. うみ (2026) -->
+            <article onclick="openWorkModal('sea')" role="button" tabindex="0"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openWorkModal('sea');}"
+                     class="group cursor-pointer rounded-sm bg-cinema-card border border-cinema-border hover:border-cinema-gold/60 transition-all duration-300 overflow-hidden reveal flex flex-col">
+                <div class="relative aspect-video w-full overflow-hidden bg-black">
+                    <img src="https://img.youtube.com/vi/PV695crUFrw/maxresdefault.jpg"
+                         onerror="this.onerror=null;this.src='https://img.youtube.com/vi/PV695crUFrw/hqdefault.jpg';"
+                         alt="うみ サムネイル"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <div class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-black/80 backdrop-blur-sm border border-white/15 font-mono text-[11px] text-cinema-gold">
+                        05 / 2026
+                    </div>
+                    <div class="absolute top-3 right-3 px-2.5 py-1 rounded-sm bg-cinema-gold text-black font-mono text-[10px] font-bold tracking-wider">
+                        MOVIE
+                    </div>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold tracking-tight group-hover:text-cinema-gold transition-colors mb-2">
+                            うみ
+                        </h3>
+                        <p class="text-xs font-mono text-cinema-silver mb-3">
+                            監督・脚本・撮影・編集
+                        </p>
+                        <p class="text-sm text-cinema-silver leading-relaxed line-clamp-2">
+                            寄せては返す波のように揺れる感情と、海辺の空気感を通して描いたショート作品。
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-cinema-border/70 flex items-center justify-between text-xs font-mono text-cinema-gold">
+                        <span>WATCH &amp; DETAILS</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 06. ゴミ箱人間と私 (2026) -->
+            <article onclick="openWorkModal('trashman')" role="button" tabindex="0"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openWorkModal('trashman');}"
+                     class="group cursor-pointer rounded-sm bg-cinema-card border border-cinema-border hover:border-cinema-gold/60 transition-all duration-300 overflow-hidden reveal flex flex-col">
+                <div class="relative aspect-video w-full overflow-hidden bg-black">
+                    <img src="https://img.youtube.com/vi/w6UkSUQugaY/maxresdefault.jpg"
+                         onerror="this.onerror=null;this.src='https://img.youtube.com/vi/w6UkSUQugaY/hqdefault.jpg';"
+                         alt="ゴミ箱人間と私 サムネイル"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <div class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-black/80 backdrop-blur-sm border border-white/15 font-mono text-[11px] text-cinema-gold">
+                        06 / 2026
+                    </div>
+                    <div class="absolute top-3 right-3 px-2.5 py-1 rounded-sm bg-cinema-gold text-black font-mono text-[10px] font-bold tracking-wider">
+                        SCRIPT
+                    </div>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold tracking-tight group-hover:text-cinema-gold transition-colors mb-2">
+                            ゴミ箱人間と私
+                        </h3>
+                        <p class="text-xs font-mono text-cinema-silver mb-3">
+                            脚本
+                        </p>
+                        <p class="text-sm text-cinema-silver leading-relaxed line-clamp-2">
+                            「ゴミ箱人間」という印象的なモチーフを軸に、主人公との距離感や心の揺れを描いた作品。
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-cinema-border/70 flex items-center justify-between text-xs font-mono text-cinema-gold">
+                        <span>WATCH &amp; DETAILS</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 07. 丸山円 (2026) -->
+            <article onclick="openWorkModal('maruyamadmadoka')" role="button" tabindex="0"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openWorkModal('maruyamadmadoka');}"
+                     class="group cursor-pointer rounded-sm bg-cinema-card border border-cinema-border hover:border-cinema-gold/60 transition-all duration-300 overflow-hidden reveal flex flex-col">
+                <div class="relative aspect-video w-full overflow-hidden bg-black">
+                    <img src="https://img.youtube.com/vi/A4UCsTIUytY/maxresdefault.jpg"
+                         onerror="this.onerror=null;this.src='https://img.youtube.com/vi/A4UCsTIUytY/hqdefault.jpg';"
+                         alt="丸山円 サムネイル"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <div class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-black/80 backdrop-blur-sm border border-white/15 font-mono text-[11px] text-cinema-gold">
+                        07 / 2026
+                    </div>
+                    <div class="absolute top-3 right-3 px-2.5 py-1 rounded-sm bg-cinema-gold text-black font-mono text-[10px] font-bold tracking-wider">
+                        MOVIE
+                    </div>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold tracking-tight group-hover:text-cinema-gold transition-colors mb-2">
+                            丸山円
+                        </h3>
+                        <p class="text-xs font-mono text-cinema-silver mb-3">
+                            監督・脚本・撮影・編集
+                        </p>
+                        <p class="text-sm text-cinema-silver leading-relaxed line-clamp-2">
+                            人物の佇まいや心の機微を軸に、監督・脚本・撮影・編集を一貫して担った映像作品。
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-cinema-border/70 flex items-center justify-between text-xs font-mono text-cinema-gold">
+                        <span>WATCH &amp; DETAILS</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-24 sm:py-32 px-6 max-w-6xl mx-auto border-t border-cinema-border/60">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            <div class="lg:col-span-5 reveal">
+                <div class="relative group">
+                    <div id="portraitDropZone"
+                         class="aspect-[4/5] w-full overflow-hidden rounded-sm bg-cinema-card border border-cinema-border hover:border-cinema-gold/60 transition-colors relative">
+                        <img id="profilePortraitImg"
+                             src="data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='1000' viewBox='0 0 800 1000'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%2317171c'/%3E%3Cstop offset='100%25' stop-color='%230b0b0d'/%3E%3C/linearGradient%3E%3ClinearGradient id='hair' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232f5fa8'/%3E%3Cstop offset='100%25' stop-color='%23162b52'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='1000' fill='url(%23bg)'/%3E%3Ccircle cx='400' cy='390' r='118' fill='%23d8c3b4'/%3E%3Cpath d='M255 370 C255 215, 545 215, 545 370 C555 445, 565 510, 540 560 L505 515 C490 420, 465 320, 400 315 C335 320, 310 420, 295 515 L260 560 C235 510, 245 445, 255 370 Z' fill='url(%23hair)'/%3E%3Ccircle cx='358' cy='395' r='8' fill='%2318181b'/%3E%3Ccircle cx='442' cy='395' r='8' fill='%2318181b'/%3E%3Cpath d='M382 448 Q400 456 418 448' stroke='%239c7a6b' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Cpath d='M180 1000 C190 740, 265 615, 400 615 C535 615, 610 740, 620 1000 Z' fill='%231a1a20' stroke='%2332323c' stroke-width='3'/%3E%3Cpath d='M355 618 L400 725 L445 618' fill='none' stroke='%23d4af37' stroke-width='3' opacity='0.75'/%3E%3Ctext x='400' y='885' text-anchor='middle' fill='%23d4af37' font-family='monospace' font-size='22' letter-spacing='6'%3EYUTARO MIYAMOTO%3C/text%3E%3Ctext x='400' y='922' text-anchor='middle' fill='%23a1a1aa' font-family='monospace' font-size='15' letter-spacing='3'%3EIMG_9744_4.JPG PLACEHOLDER%3C/text%3E%3C/svg%3E"
+                             alt="宮本 祐大朗 プロフィール写真"
+                             class="w-full h-full object-cover object-[50%_28%] grayscale group-hover:grayscale-0 transition-all duration-700" />
+                    </div>
+                    <div class="mt-4 flex items-center justify-between text-xs text-cinema-silver font-mono">
+                        <span>YUTARO MIYAMOTO</span>
+                        <span>MEIJI GAKUIN UNIV.</span>
+                    </div>
+
+                    <div class="mt-3 p-3.5 rounded-sm bg-cinema-card/80 border border-cinema-border/80 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <label id="portraitSelectLabel"
+                                       for="portraitFileInput"
+                                       class="cursor-pointer inline-flex items-center px-3 py-1.5 rounded-sm bg-cinema-gold text-black font-mono text-[11px] font-semibold hover:bg-cinema-goldLight transition-colors">
+                                    画像ファイルを選択
+                                </label>
+                                <button id="portraitLockBtn"
+                                        type="button"
+                                        onclick="togglePortraitLock()"
+                                        class="px-3 py-1.5 rounded-sm border border-cinema-gold/60 font-mono text-[11px] text-cinema-gold hover:bg-cinema-gold hover:text-black transition-colors">
+                                    写真を固定
+                                </button>
+                            </div>
+                            <input id="portraitFileInput"
+                                   type="file"
+                                   accept="image/*"
+                                   class="hidden"
+                                   onchange="handlePortraitFileSelect(event)" />
+                            <button type="button"
+                                    onclick="copyPortraitDataUrl()"
+                                    class="px-3 py-1.5 rounded-sm border border-cinema-border font-mono text-[11px] text-white hover:border-cinema-gold/60 hover:text-cinema-gold transition-colors">
+                                BASE64をコピー
+                            </button>
+                        </div>
+                        <p id="portraitNotice" class="text-[11px] text-cinema-silver/85 leading-relaxed">
+                            手元の画像ファイルを選ぶとその場で写真に切り替わり、「BASE64をコピー」からHTML埋め込み用コードを取得できます。
+                        </p>
+                        <textarea id="portraitBase64Output"
+                                  rows="2"
+                                  readonly
+                                  placeholder="画像を選ぶと data:image/jpeg;base64,... がここに生成されます"
+                                  class="w-full rounded-sm bg-black/70 border border-cinema-border p-2 font-mono text-[10px] text-cinema-silver focus:outline-none focus:border-cinema-gold/60"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 reveal">
+                <p class="font-mono text-xs tracking-[0.25em] text-cinema-gold mb-2">ABOUT &amp; PHILOSOPHY</p>
+                <h2 class="text-2xl sm:text-4xl font-bold tracking-tight mb-6">宮本 祐大朗</h2>
+
+                <div class="space-y-4 text-sm text-cinema-silver leading-loose mb-8">
+                    <p>
+                        広告代理店で働く父の背中を見て育ち、幼い頃から「人の心を動かし、世の中に新しい空気をつくる仕事」に強い憧れを抱いてきました。父が手掛けた企画が誰かの日常を少し明るくし、会話のきっかけを生む姿を間近で見てきたことが、私のクリエイティブの原点です。
+                    </p>
+                    <p>
+                        大学では映画制作に打ち込み、<strong class="text-white font-medium">監督・脚本・撮影・編集</strong>のすべてを一貫して手掛けてきました。物語の構造設計から、感情を揺さぶる画作り、余韻を残す編集まで、映像の力で人の感情を動かす経験を積んできました。父の背中に追いつき、やがて超えていく存在として、映画制作で培った「人の心を動かす表現力」を広告の現場で発揮したいと考えています。
+                    </p>
+                </div>
+
+                <div class="border-t border-cinema-border pt-6 mb-8">
+                    <h4 class="text-xs font-mono tracking-[0.2em] text-cinema-gold mb-4">BIOGRAPHY / FILMOGRAPHY</h4>
+                    <ul class="space-y-3 text-xs text-cinema-silver">
+                        <li class="flex gap-4">
+                            <span class="font-mono text-white/60 shrink-0">2024.04</span>
+                            <span>明治学院大学 入学 ／ 学内映画制作団体「シネマ研究会」に所属。自主映画制作の活動を開始。</span>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="font-mono text-white/60 shrink-0">2025.11</span>
+                            <span>明治学院大学 文化祭（白金祭）にて自主制作映画を上映。監督・脚本・撮影・編集を担当した作品を発表。</span>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="font-mono text-white/60 shrink-0">2026.11</span>
+                            <span>明治学院大学 文化祭（白金祭）にて新作映画を上映。2年連続での文化祭上映を達成し、企画から仕上げまで一貫した映像表現を追求。</span>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="font-mono text-cinema-gold shrink-0">2026.12 - Present</span>
+                            <span>広告業界でのクリエイティブ職・企画職を目指し、就職活動および新規映像制作を推進中。</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-mono">
+                    <div class="p-3.5 rounded-sm bg-cinema-card border border-cinema-border">
+                        <div class="text-cinema-gold mb-1">01. SCRIPT</div>
+                        <div class="text-white">物語・企画設計</div>
+                    </div>
+                    <div class="p-3.5 rounded-sm bg-cinema-card border border-cinema-border">
+                        <div class="text-cinema-gold mb-1">02. DIRECT</div>
+                        <div class="text-white">演出・感情設計</div>
+                    </div>
+                    <div class="p-3.5 rounded-sm bg-cinema-card border border-cinema-border">
+                        <div class="text-cinema-gold mb-1">03. CAMERA</div>
+                        <div class="text-white">光と構図の画作り</div>
+                    </div>
+                    <div class="p-3.5 rounded-sm bg-cinema-card border border-cinema-border">
+                        <div class="text-cinema-gold mb-1">04. EDIT</div>
+                        <div class="text-white">テンポと余韻の編集</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 sm:py-28 px-6 max-w-6xl mx-auto border-t border-cinema-border/60">
+        <div class="rounded-sm bg-cinema-card border border-cinema-border p-8 sm:p-12 reveal">
+            <p class="font-mono text-xs tracking-[0.25em] text-cinema-gold mb-2">CONTACT</p>
+            <h2 class="text-2xl sm:text-4xl font-bold tracking-tight mb-4">ご連絡先</h2>
+            <p class="text-sm text-cinema-silver leading-relaxed max-w-2xl mb-8">
+                就職活動・インターン・映像制作のご相談など、お気軽にご連絡ください。作品詳細や追加資料のご要望にも迅速に対応いたします。
+            </p>
+
+            <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                <a href="mailto:yutaromiyamoto61@gmail.com"
+                   class="inline-flex items-center justify-center px-6 py-3 rounded-sm bg-cinema-gold text-black font-mono text-xs font-semibold tracking-wider hover:bg-cinema-goldLight transition-colors">
+                    yutaromiyamoto61@gmail.com
+                </a>
+                <button type="button"
+                        onclick="copyContactEmail('yutaromiyamoto61@gmail.com')"
+                        class="inline-flex items-center justify-center px-5 py-3 rounded-sm border border-cinema-border font-mono text-xs text-white hover:border-cinema-gold/60 hover:text-cinema-gold transition-colors">
+                    <span id="copyEmailLabel">COPY ADDRESS</span>
+                </button>
+                <span id="copyEmailStatus" class="text-xs font-mono text-cinema-gold"></span>
+            </div>
+
+            <div class="mt-10 pt-8 border-t border-cinema-border/80 space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div>
+                        <p class="font-mono text-xs tracking-[0.2em] text-cinema-gold">GITHUB PAGES &amp; SHARE LINK</p>
+                        <p class="text-xs text-cinema-silver mt-1">
+                            GitHub Pages の公開URL（例: <code>https://yutaromiyamoto61-jpg.github.io/portfolio/</code>）を設定すると、共有用リンクに反映されます。
+                        </p>
+                    </div>
+                    <button type="button"
+                            onclick="detectCurrentPageUrl()"
+                            class="self-start sm:self-auto px-3 py-1.5 rounded-sm border border-cinema-border font-mono text-[11px] text-cinema-silver hover:border-cinema-gold/60 hover:text-cinema-gold transition-colors">
+                        CURRENT URL
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
+                    <div class="md:col-span-8">
+                        <input id="githubPagesUrlInput"
+                               type="url"
+                               placeholder="https://yutaromiyamoto61-jpg.github.io/portfolio/"
+                               oninput="handleGithubUrlChange(event)"
+                               class="w-full px-3.5 py-2.5 rounded-sm bg-black/70 border border-cinema-border font-mono text-xs text-white placeholder:text-zinc-500 focus:outline-none focus:border-cinema-gold" />
+                    </div>
+                    <div class="md:col-span-4 flex items-center gap-2">
+                        <button type="button"
+                                onclick="applyAndCopyShareUrl()"
+                                class="flex-1 px-4 py-2.5 rounded-sm bg-cinema-gold text-black font-mono text-xs font-semibold tracking-wider hover:bg-cinema-goldLight transition-colors">
+                            <span id="copyShareUrlLabel">COPY LINK</span>
+                        </button>
+                        <a id="openShareUrlLink"
+                           href="#top"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="px-3.5 py-2.5 rounded-sm border border-cinema-border font-mono text-xs text-white hover:border-cinema-gold/60 hover:text-cinema-gold transition-colors">
+                            OPEN ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs font-mono">
+                    <span id="shareUrlPreview" class="text-cinema-silver break-all">LINK: (未設定 - 現在のページURLを使用)</span>
+                    <span id="shareUrlStatus" class="text-cinema-gold"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-cinema-border py-10 px-6 max-w-6xl mx-auto">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cinema-silver">
+            <div class="font-mono tracking-wider">
+                &copy; 2026 YUTARO MIYAMOTO. ALL RIGHTS RESERVED.
+            </div>
+            <a href="mailto:yutaromiyamoto61@gmail.com" class="font-mono text-cinema-gold hover:underline">
+                yutaromiyamoto61@gmail.com
+            </a>
+        </div>
+    </footer>
+
+    <!-- WORK DETAIL MODAL -->
+    <div id="workModal"
+         class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4 sm:p-6 overflow-y-auto"
+         aria-modal="true" role="dialog" aria-labelledby="modalTitle">
+        <div id="workModalCard"
+             class="relative w-full max-w-3xl rounded-sm bg-cinema-card border border-cinema-border shadow-2xl overflow-hidden my-auto">
+            <div class="flex items-center justify-between px-6 py-4 border-b border-cinema-border">
+                <div class="flex items-center gap-3">
+                    <span id="modalYear" class="font-mono text-xs text-cinema-gold">2026</span>
+                    <h3 id="modalTitle" class="text-lg sm:text-xl font-bold tracking-tight">作品タイトル</h3>
+                </div>
+                <button type="button"
+                        onclick="closeWorkModal()"
+                        class="px-3 py-1 rounded-sm border border-cinema-border font-mono text-xs text-cinema-silver hover:text-white hover:border-white/40 transition-colors">
+                    CLOSE [ESC]
+                </button>
+            </div>
+
+            <div class="relative aspect-video w-full bg-black flex items-center justify-center">
+                <iframe id="modalVideoIframe"
+                        class="w-full h-full"
+                        src=""
+                        title="YouTube video player"
+                        frameborder="0"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen></iframe>
+            </div>
+
+            <div class="px-6 py-3 bg-black/50 border-b border-cinema-border/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-cinema-silver">
+                <span>埋め込み再生が表示されない場合は、YouTube上で直接ご視聴いただけます。</span>
+                <div class="flex items-center gap-4 font-mono shrink-0">
+                    <button type="button"
+                            onclick="reloadModalVideo()"
+                            class="text-white hover:text-cinema-gold transition-colors">
+                        ↻ RELOAD
+                    </button>
+                    <a id="modalYoutubeDirectLink"
+                       href="#"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="px-3 py-1 rounded-sm bg-cinema-gold text-black font-semibold hover:bg-cinema-goldLight transition-colors">
+                        OPEN YOUTUBE ↗
+                    </a>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-cinema-gold border-b border-cinema-border pb-3">
+                    <span id="modalRole">監督・脚本・撮影・編集</span>
+                    <a id="modalYoutubeExternal" href="#" target="_blank" rel="noopener noreferrer" class="hover:underline">
+                        WATCH ON YOUTUBE ↗
+                    </a>
+                </div>
+                <div>
+                    <h4 class="text-xs font-mono tracking-widest text-cinema-silver mb-2">SYNOPSIS / OVERVIEW</h4>
+                    <p id="modalSynopsis" class="text-sm text-white/90 leading-relaxed"></p>
+                </div>
+                <div>
+                    <h4 class="text-xs font-mono tracking-widest text-cinema-silver mb-2">DIRECTION &amp; EDITING NOTES</h4>
+                    <p id="modalNotes" class="text-sm text-cinema-silver leading-relaxed"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const worksData = {
+            breath: {
+                title: 'そっと深呼吸',
+                year: '2025',
+                role: '監督・脚本・撮影・編集',
+                youtubeId: 'Alq1Uq5TOaE',
+                synopsis: '日々の忙しさや気負いの中で息が詰まりそうになる瞬間、ふとした風景や静かな時間に触れて「そっと深呼吸」を取り戻すまでの心の変化を描いた作品です。',
+                notes: '脚本段階からセリフを絞り、呼吸の音や環境音、光の移ろいを重視して設計。撮影では余白のある構図を選び、編集ではカットの尺を少し長めに取ることで観る人自身の呼吸が整うようなリズムを目指しました。'
+            },
+            oneday: {
+                title: 'ある日',
+                year: '2026',
+                role: '監督・脚本・撮影・編集',
+                youtubeId: 'F_2Tp23YvRg',
+                synopsis: '何気ない一日をきっかけに交錯する心の揺れ動きを、自然光と余白のあるカット割りで紡いだ作品です。',
+                notes: '日常のふとした瞬間や表情の変化を丁寧に拾い上げるため、カメラワークは静かに保ちつつ、編集ではシーンごとの温度差と余韻を意識して構成しました。'
+            },
+            shouldisay: {
+                title: 'いうべき？',
+                year: '2026',
+                role: '監督・脚本・撮影・編集',
+                youtubeId: 'nMEjG2AC5cc',
+                synopsis: '伝えるか、飲み込むか。言葉にする直前の逡巡と緊張感を、視線や間の取り方で描き出した作品です。',
+                notes: '言い出せない気持ちの揺れを強調するため、会話の間や視線のカットバック、呼吸のタイミングにこだわって撮影・編集を行いました。'
+            },
+            wayhome: {
+                title: '帰り道',
+                year: '2025',
+                role: '監督・脚本・撮影・編集',
+                youtubeId: 'sDb3y1pw67E',
+                synopsis: '一日の終わり、家路につく時間の中で本音や温度がほどけていく情景を丁寧に追った作品です。',
+                notes: '夕暮れから夜へと移り変わる光の表情と、歩く歩幅や街の音の広がりを活かし、観終わった後に静かな余韻が残るテンポに仕上げました。'
+            },
+            sea: {
+                title: 'うみ',
+                year: '2026',
+                role: '監督・脚本・撮影・編集',
+                youtubeId: 'PV695crUFrw',
+                synopsis: '寄せては返す波のように揺れる感情と、海辺の空気感を通して描いたショート作品です。',
+                notes: '波音や風の気配、光の反射を活かした画作りと、感情の起伏に寄り添う編集テンポを意識して制作しました。'
+            },
+            trashman: {
+                title: 'ゴミ箱人間と私',
+                year: '2026',
+                role: '脚本',
+                youtubeId: 'w6UkSUQugaY',
+                synopsis: '「ゴミ箱人間」という印象的なモチーフを軸に、主人公との距離感や心の揺れを描いた作品です。',
+                notes: '脚本を担当。奇抜な設定をリアリティある会話とキャラクターの感情線に落とし込み、物語の軸と展開を組み立てました。'
+            },
+            maruyamadmadoka: {
+                title: '丸山円',
+                year: '2026',
+                role: '監督・脚本・撮影・編集',
+                youtubeId: 'A4UCsTIUytY',
+                synopsis: '人物の佇まいや心の機微を軸に、監督・脚本・撮影・編集を一貫して担った映像作品です。',
+                notes: '企画・脚本から撮影、編集までを一貫して担当し、画面内の視線や間合いによって登場人物の存在感と物語の輪郭を描き出しました。'
+            }
+        };
+
+        let activeWorkKey = null;
+        const PORTRAIT_LOCK_KEY = 'ym_portrait_locked_v1';
+        const PORTRAIT_DATA_KEY = 'ym_portrait_dataurl_v1';
+        const GITHUB_PAGES_URL_KEY = 'ym_github_pages_url_v1';
+        let isPortraitLocked = false;
+
+        function updatePortraitLockUI() {
+            const lockBtn = document.getElementById('portraitLockBtn');
+            const selectLabel = document.getElementById('portraitSelectLabel');
+            const fileInput = document.getElementById('portraitFileInput');
+            if (lockBtn) {
+                lockBtn.textContent = isPortraitLocked ? '固定中（解除）' : '写真を固定';
+            }
+            if (selectLabel) {
+                selectLabel.classList.toggle('opacity-40', isPortraitLocked);
+                selectLabel.classList.toggle('pointer-events-none', isPortraitLocked);
+            }
+            if (fileInput) {
+                fileInput.disabled = isPortraitLocked;
+            }
+        }
+
+        function togglePortraitLock() {
+            isPortraitLocked = !isPortraitLocked;
+            const imgEl = document.getElementById('profilePortraitImg');
+            const noticeEl = document.getElementById('portraitNotice');
+            try {
+                localStorage.setItem(PORTRAIT_LOCK_KEY, isPortraitLocked ? 'true' : 'false');
+                if (isPortraitLocked && imgEl && imgEl.src) {
+                    localStorage.setItem(PORTRAIT_DATA_KEY, imgEl.src);
+                }
+            } catch (e) {}
+            updatePortraitLockUI();
+            if (noticeEl) {
+                noticeEl.textContent = isPortraitLocked
+                    ? 'プロフィール写真を固定しました。'
+                    : 'プロフィール写真の固定を解除しました。';
+            }
+        }
+
+        function applyPortraitFile(file) {
+            const noticeEl = document.getElementById('portraitNotice');
+            const imgEl = document.getElementById('profilePortraitImg');
+            const outputEl = document.getElementById('portraitBase64Output');
+            if (!file || !file.type.startsWith('image/')) return;
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                const dataUrl = e.target && typeof e.target.result === 'string' ? e.target.result : '';
+                if (!dataUrl) return;
+                if (imgEl) imgEl.src = dataUrl;
+                if (outputEl) outputEl.value = dataUrl;
+                try { localStorage.setItem(PORTRAIT_DATA_KEY, dataUrl); } catch (err) {}
+                if (noticeEl) noticeEl.textContent = `「${file.name}」を読み込みました。`;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function handlePortraitFileSelect(event) {
+            const file = event && event.target && event.target.files ? event.target.files[0] : null;
+            applyPortraitFile(file);
+        }
+
+        function fallbackCopyText(text, callback) {
+            try {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                if (typeof callback === 'function') callback();
+            } catch (e) {}
+        }
+
+        function copyPortraitDataUrl() {
+            const outputEl = document.getElementById('portraitBase64Output');
+            const noticeEl = document.getElementById('portraitNotice');
+            const value = outputEl ? outputEl.value.trim() : '';
+            if (!value) {
+                if (noticeEl) noticeEl.textContent = '先に「画像ファイルを選択」から画像を読み込んでください。';
+                return;
+            }
+            fallbackCopyText(value, function () {
+                if (noticeEl) noticeEl.textContent = 'Base64文字列をコピーしました。';
+            });
+        }
+
+        function openWorkModal(workKey) {
+            const work = worksData[workKey];
+            if (!work) return;
+            activeWorkKey = workKey;
+            const modal = document.getElementById('workModal');
+            document.getElementById('modalTitle').textContent = work.title;
+            document.getElementById('modalYear').textContent = work.year;
+            document.getElementById('modalRole').textContent = work.role;
+            document.getElementById('modalSynopsis').textContent = work.synopsis;
+            document.getElementById('modalNotes').textContent = work.notes;
+            const watchUrl = `https://www.youtube.com/watch?v=${work.youtubeId}`;
+            document.getElementById('modalVideoIframe').src = `https://www.youtube.com/embed/${work.youtubeId}?rel=0&playsinline=1`;
+            document.getElementById('modalYoutubeExternal').href = watchUrl;
+            document.getElementById('modalYoutubeDirectLink').href = watchUrl;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function reloadModalVideo() {
+            if (!activeWorkKey || !worksData[activeWorkKey]) return;
+            const iframeEl = document.getElementById('modalVideoIframe');
+            const id = worksData[activeWorkKey].youtubeId;
+            iframeEl.src = '';
+            setTimeout(() => {
+                iframeEl.src = `https://www.youtube.com/embed/${id}?rel=0&playsinline=1`;
+            }, 80);
+        }
+
+        function closeWorkModal() {
+            activeWorkKey = null;
+            const modal = document.getElementById('workModal');
+            document.getElementById('modalVideoIframe').src = '';
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function copyContactEmail(email) {
+            const statusEl = document.getElementById('copyEmailStatus');
+            const labelEl = document.getElementById('copyEmailLabel');
+            fallbackCopyText(email, () => {
+                if (statusEl) statusEl.textContent = `Copied: ${email}`;
+                if (labelEl) labelEl.textContent = 'COPIED';
+                setTimeout(() => {
+                    if (statusEl) statusEl.textContent = '';
+                    if (labelEl) labelEl.textContent = 'COPY ADDRESS';
+                }, 2500);
+            });
+        }
+
+        function normalizePublicUrl(rawUrl) {
+            const trimmed = (rawUrl || '').trim();
+            if (!trimmed || !/^https?:\/\//i.test(trimmed)) return '';
+            try {
+                const parsed = new URL(trimmed);
+                return (parsed.protocol === 'http:' || parsed.protocol === 'https:') ? parsed.toString() : '';
+            } catch (e) {
+                return '';
+            }
+        }
+
+        function syncShareUrlUI(saveToStorage = false) {
+            const inputEl = document.getElementById('githubPagesUrlInput');
+            const previewEl = document.getElementById('shareUrlPreview');
+            const openLinkEl = document.getElementById('openShareUrlLink');
+            const rawVal = inputEl ? inputEl.value.trim() : '';
+            const normalized = normalizePublicUrl(rawVal);
+            if (saveToStorage) {
+                try { localStorage.setItem(GITHUB_PAGES_URL_KEY, rawVal); } catch (e) {}
+            }
+            const effectiveUrl = normalized || (window.location && /^https?:/i.test(window.location.protocol) ? window.location.href : '');
+            if (previewEl) {
+                previewEl.textContent = effectiveUrl ? `SHARE LINK: ${effectiveUrl}` : 'LINK: (未設定 - 公開URLを入力してください)';
+            }
+            if (openLinkEl) {
+                openLinkEl.href = effectiveUrl || '#top';
+            }
+        }
+
+        function handleGithubUrlChange() {
+            syncShareUrlUI(true);
+        }
+
+        function detectCurrentPageUrl() {
+            const inputEl = document.getElementById('githubPagesUrlInput');
+            const statusEl = document.getElementById('shareUrlStatus');
+            if (window.location && /^https?:/i.test(window.location.protocol)) {
+                if (inputEl) inputEl.value = window.location.href;
+                syncShareUrlUI(true);
+                if (statusEl) statusEl.textContent = '現在のページURLを反映しました';
+            }
+        }
+
+        function applyAndCopyShareUrl() {
+            const inputEl = document.getElementById('githubPagesUrlInput');
+            const statusEl = document.getElementById('shareUrlStatus');
+            const labelEl = document.getElementById('copyShareUrlLabel');
+            syncShareUrlUI(true);
+            const target = normalizePublicUrl(inputEl ? inputEl.value : '') || (window.location && /^https?:/i.test(window.location.protocol) ? window.location.href : '');
+            if (!target) {
+                if (statusEl) statusEl.textContent = 'https:// から始まるURLを入力してください';
+                return;
+            }
+            fallbackCopyText(target, () => {
+                if (statusEl) statusEl.textContent = `Copied: ${target}`;
+                if (labelEl) labelEl.textContent = 'COPIED';
+                setTimeout(() => {
+                    if (statusEl) statusEl.textContent = '';
+                    if (labelEl) labelEl.textContent = 'COPY LINK';
+                }, 2500);
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            try {
+                isPortraitLocked = localStorage.getItem(PORTRAIT_LOCK_KEY) === 'true';
+                const savedImg = localStorage.getItem(PORTRAIT_DATA_KEY);
+                const imgEl = document.getElementById('profilePortraitImg');
+                if (imgEl && savedImg) imgEl.src = savedImg;
+                const savedUrl = localStorage.getItem(GITHUB_PAGES_URL_KEY);
+                const urlInput = document.getElementById('githubPagesUrlInput');
+                if (urlInput && savedUrl) urlInput.value = savedUrl;
+            } catch (e) {}
+            updatePortraitLockUI();
+            syncShareUrlUI(false);
+
+            const modal = document.getElementById('workModal');
+            if (modal) {
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) closeWorkModal();
+                });
+            }
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closeWorkModal();
+            });
+        });
+    </script>
+</body>
+</html>
