@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="ja" class="scroll-smooth dark">
 <head>
     <meta charset="UTF-8" />
@@ -44,21 +44,15 @@
             overflow-x: hidden;
         }
         .reveal {
-            opacity: 0;
-            transform: translateY(18px);
-            transition: opacity 0.7s ease, transform 0.7s ease;
-        }
-        .reveal.is-visible {
             opacity: 1;
             transform: translateY(0);
+            transition: opacity 0.6s ease, transform 0.6s ease;
         }
     </style>
 </head>
 <body class="bg-cinema-bg text-white antialiased selection:bg-cinema-gold selection:text-black">
 
-    <!-- =====================================================================
-         HEADER / NAVIGATION
-    ====================================================================== -->
+    <!-- HEADER / NAVIGATION -->
     <header class="sticky top-0 z-40 bg-cinema-bg/85 backdrop-blur-md border-b border-cinema-border/80">
         <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
             <a href="#top" class="font-mono text-xs sm:text-sm tracking-[0.2em] text-white hover:text-cinema-gold transition-colors">
@@ -72,9 +66,7 @@
         </div>
     </header>
 
-    <!-- =====================================================================
-         HERO SECTION
-    ====================================================================== -->
+    <!-- HERO SECTION -->
     <section id="top" class="pt-20 pb-24 sm:pt-28 sm:pb-32 px-6 max-w-6xl mx-auto">
         <p class="font-mono text-xs tracking-[0.28em] text-cinema-gold mb-4">
             DIRECTOR / SCREENWRITER / CINEMATOGRAPHER / EDITOR
@@ -98,16 +90,13 @@
         </div>
     </section>
 
-    <!-- =====================================================================
-         WORKS SECTION（作品一覧・全7作品）
-    ====================================================================== -->
+    <!-- WORKS SECTION（全7作品） -->
     <section id="works" class="py-20 sm:py-28 px-6 max-w-6xl mx-auto border-t border-cinema-border/60">
         <div class="mb-12 reveal">
             <p class="font-mono text-xs tracking-[0.25em] text-cinema-gold mb-2">SELECTED WORKS</p>
             <h2 class="text-2xl sm:text-4xl font-bold tracking-tight">映像作品一覧</h2>
         </div>
 
-        <!-- 作品グリッド（全7作品） -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
 
             <!-- 01. そっと深呼吸 (2025) -->
@@ -358,12 +347,9 @@
         </div>
     </section>
 
-    <!-- =====================================================================
-         ABOUT SECTION（自己紹介・広告業界への想い・経歴）
-    ====================================================================== -->
+    <!-- ABOUT SECTION -->
     <section id="about" class="py-24 sm:py-32 px-6 max-w-6xl mx-auto border-t border-cinema-border/60">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-            <!-- 左カラム：プロフィール写真・基本情報 -->
             <div class="lg:col-span-5 reveal">
                 <div class="relative group">
                     <div id="portraitDropZone"
@@ -378,7 +364,6 @@
                         <span>MEIJI GAKUIN UNIV.</span>
                     </div>
 
-                    <!-- 手元の画像ファイルをその場で読み込んで表示・Base64取得するコントロール -->
                     <div class="mt-3 p-3.5 rounded-sm bg-cinema-card/80 border border-cinema-border/80 space-y-2.5">
                         <div class="flex flex-wrap items-center justify-between gap-2">
                             <div class="flex flex-wrap items-center gap-2">
@@ -417,12 +402,10 @@
                 </div>
             </div>
 
-            <!-- 右カラム：広告業界への想い・経歴 -->
             <div class="lg:col-span-7 reveal">
                 <p class="font-mono text-xs tracking-[0.25em] text-cinema-gold mb-2">ABOUT &amp; PHILOSOPHY</p>
                 <h2 class="text-2xl sm:text-4xl font-bold tracking-tight mb-6">宮本 祐大朗</h2>
 
-                <!-- 自己紹介・広告業界への想い -->
                 <div class="space-y-4 text-sm text-cinema-silver leading-loose mb-8">
                     <p>
                         広告代理店で働く父の背中を見て育ち、幼い頃から「人の心を動かし、世の中に新しい空気をつくる仕事」に強い憧れを抱いてきました。父が手掛けた企画が誰かの日常を少し明るくし、会話のきっかけを生む姿を間近で見てきたことが、私のクリエイティブの原点です。
@@ -432,7 +415,6 @@
                     </p>
                 </div>
 
-                <!-- 経歴・年表（Biography） -->
                 <div class="border-t border-cinema-border pt-6 mb-8">
                     <h4 class="text-xs font-mono tracking-[0.2em] text-cinema-gold mb-4">BIOGRAPHY / FILMOGRAPHY</h4>
                     <ul class="space-y-3 text-xs text-cinema-silver">
@@ -455,7 +437,6 @@
                     </ul>
                 </div>
 
-                <!-- 制作プロセス・強み -->
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-mono">
                     <div class="p-3.5 rounded-sm bg-cinema-card border border-cinema-border">
                         <div class="text-cinema-gold mb-1">01. SCRIPT</div>
@@ -478,9 +459,7 @@
         </div>
     </section>
 
-    <!-- =====================================================================
-         CONTACT SECTION
-    ====================================================================== -->
+    <!-- CONTACT SECTION -->
     <section id="contact" class="py-20 sm:py-28 px-6 max-w-6xl mx-auto border-t border-cinema-border/60">
         <div class="rounded-sm bg-cinema-card border border-cinema-border p-8 sm:p-12 reveal">
             <p class="font-mono text-xs tracking-[0.25em] text-cinema-gold mb-2">CONTACT</p>
@@ -502,13 +481,12 @@
                 <span id="copyEmailStatus" class="text-xs font-mono text-cinema-gold"></span>
             </div>
 
-            <!-- GitHub Pages 公開URL・共有リンク設定 -->
             <div class="mt-10 pt-8 border-t border-cinema-border/80 space-y-4">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                     <div>
                         <p class="font-mono text-xs tracking-[0.2em] text-cinema-gold">GITHUB PAGES &amp; SHARE LINK</p>
                         <p class="text-xs text-cinema-silver mt-1">
-                            GitHub Pages の公開URL（例: <code>https://username.github.io/portfolio/</code>）を設定すると、共有用リンクや canonical / og:url に反映されます。
+                            GitHub Pages の公開URL（例: <code>https://yutaromiyamoto61-jpg.github.io/portfolio/</code>）を設定すると、共有用リンクに反映されます。
                         </p>
                     </div>
                     <button type="button"
@@ -522,7 +500,7 @@
                     <div class="md:col-span-8">
                         <input id="githubPagesUrlInput"
                                type="url"
-                               placeholder="https://your-username.github.io/your-repo/"
+                               placeholder="https://yutaromiyamoto61-jpg.github.io/portfolio/"
                                oninput="handleGithubUrlChange(event)"
                                class="w-full px-3.5 py-2.5 rounded-sm bg-black/70 border border-cinema-border font-mono text-xs text-white placeholder:text-zinc-500 focus:outline-none focus:border-cinema-gold" />
                     </div>
@@ -546,32 +524,11 @@
                     <span id="shareUrlPreview" class="text-cinema-silver break-all">LINK: (未設定 - 現在のページURLを使用)</span>
                     <span id="shareUrlStatus" class="text-cinema-gold"></span>
                 </div>
-
-                <!-- GitHub Pages アップロード用コマンド生成・コピー -->
-                <div class="pt-4 border-t border-cinema-border/60 space-y-2.5">
-                    <div class="flex flex-wrap items-center justify-between gap-2">
-                        <span class="font-mono text-[11px] text-cinema-silver">DEPLOY COMMANDS (GIT / GITHUB PAGES)</span>
-                        <button type="button"
-                                onclick="copyDeployCommands()"
-                                class="px-3 py-1 rounded-sm border border-cinema-border font-mono text-[11px] text-white hover:border-cinema-gold/60 hover:text-cinema-gold transition-colors">
-                            <span id="copyDeployCmdLabel">COPY COMMANDS</span>
-                        </button>
-                    </div>
-                    <pre id="deployCommandsBlock" class="p-3 rounded-sm bg-black/80 border border-cinema-border font-mono text-[11px] text-zinc-300 overflow-x-auto leading-relaxed">git init
-git add index.html
-git branch -M main
-git remote add origin https://github.com/&lt;ユーザー名&gt;/&lt;リポジトリ名&gt;.git
-git commit -m "Deploy portfolio to GitHub Pages"
-git push -u origin main</pre>
-                    <p id="deployCmdStatus" class="text-[11px] font-mono text-cinema-gold"></p>
-                </div>
             </div>
         </div>
     </section>
 
-    <!-- =====================================================================
-         FOOTER
-    ====================================================================== -->
+    <!-- FOOTER -->
     <footer class="border-t border-cinema-border py-10 px-6 max-w-6xl mx-auto">
         <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cinema-silver">
             <div class="font-mono tracking-wider">
@@ -583,15 +540,12 @@ git push -u origin main</pre>
         </div>
     </footer>
 
-    <!-- =====================================================================
-         WORK DETAIL MODAL（作品詳細・YouTube再生モーダル）
-    ====================================================================== -->
+    <!-- WORK DETAIL MODAL -->
     <div id="workModal"
          class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4 sm:p-6 overflow-y-auto"
          aria-modal="true" role="dialog" aria-labelledby="modalTitle">
         <div id="workModalCard"
              class="relative w-full max-w-3xl rounded-sm bg-cinema-card border border-cinema-border shadow-2xl overflow-hidden my-auto">
-            <!-- ヘッダー -->
             <div class="flex items-center justify-between px-6 py-4 border-b border-cinema-border">
                 <div class="flex items-center gap-3">
                     <span id="modalYear" class="font-mono text-xs text-cinema-gold">2026</span>
@@ -604,7 +558,6 @@ git push -u origin main</pre>
                 </button>
             </div>
 
-            <!-- YouTubeプレイヤー -->
             <div class="relative aspect-video w-full bg-black flex items-center justify-center">
                 <iframe id="modalVideoIframe"
                         class="w-full h-full"
@@ -616,9 +569,8 @@ git push -u origin main</pre>
                         allowfullscreen></iframe>
             </div>
 
-            <!-- 再生できない場合の案内バー -->
             <div class="px-6 py-3 bg-black/50 border-b border-cinema-border/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-cinema-silver">
-                <span>埋め込み再生が表示されない・エラーになる場合は、YouTube上で直接ご視聴いただけます。</span>
+                <span>埋め込み再生が表示されない場合は、YouTube上で直接ご視聴いただけます。</span>
                 <div class="flex items-center gap-4 font-mono shrink-0">
                     <button type="button"
                             onclick="reloadModalVideo()"
@@ -635,7 +587,6 @@ git push -u origin main</pre>
                 </div>
             </div>
 
-            <!-- 詳細テキスト -->
             <div class="p-6 sm:p-8 space-y-5">
                 <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-cinema-gold border-b border-cinema-border pb-3">
                     <span id="modalRole">監督・脚本・撮影・編集</span>
@@ -655,9 +606,6 @@ git push -u origin main</pre>
         </div>
     </div>
 
-    <!-- =====================================================================
-         JAVASCRIPT（モーダル制御・スクロール演出・クリップボードコピー）
-    ====================================================================== -->
     <script>
         const worksData = {
             breath: {
@@ -719,288 +667,65 @@ git push -u origin main</pre>
         };
 
         let activeWorkKey = null;
-
         const PORTRAIT_LOCK_KEY = 'ym_portrait_locked_v1';
         const PORTRAIT_DATA_KEY = 'ym_portrait_dataurl_v1';
-        const DEFAULT_PORTRAIT_SRC = "data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='1000' viewBox='0 0 800 1000'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%2317171c'/%3E%3Cstop offset='100%25' stop-color='%230b0b0d'/%3E%3C/linearGradient%3E%3ClinearGradient id='hair' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232f5fa8'/%3E%3Cstop offset='100%25' stop-color='%23162b52'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='1000' fill='url(%23bg)'/%3E%3Ccircle cx='400' cy='390' r='118' fill='%23d8c3b4'/%3E%3Cpath d='M255 370 C255 215, 545 215, 545 370 C555 445, 565 510, 540 560 L505 515 C490 420, 465 320, 400 315 C335 320, 310 420, 295 515 L260 560 C235 510, 245 445, 255 370 Z' fill='url(%23hair)'/%3E%3Ccircle cx='358' cy='395' r='8' fill='%2318181b'/%3E%3Ccircle cx='442' cy='395' r='8' fill='%2318181b'/%3E%3Cpath d='M382 448 Q400 456 418 448' stroke='%239c7a6b' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Cpath d='M180 1000 C190 740, 265 615, 400 615 C535 615, 610 740, 620 1000 Z' fill='%231a1a20' stroke='%2332323c' stroke-width='3'/%3E%3Cpath d='M355 618 L400 725 L445 618' fill='none' stroke='%23d4af37' stroke-width='3' opacity='0.75'/%3E%3Ctext x='400' y='885' text-anchor='middle' fill='%23d4af37' font-family='monospace' font-size='22' letter-spacing='6'%3EYUTARO MIYAMOTO%3C/text%3E%3Ctext x='400' y='922' text-anchor='middle' fill='%23a1a1aa' font-family='monospace' font-size='15' letter-spacing='3'%3EIMG_9744_4.JPG PLACEHOLDER%3C/text%3E%3C/svg%3E";
+        const GITHUB_PAGES_URL_KEY = 'ym_github_pages_url_v1';
         let isPortraitLocked = false;
 
         function updatePortraitLockUI() {
             const lockBtn = document.getElementById('portraitLockBtn');
             const selectLabel = document.getElementById('portraitSelectLabel');
             const fileInput = document.getElementById('portraitFileInput');
-            const dropZone = document.getElementById('portraitDropZone');
-
             if (lockBtn) {
-                if (isPortraitLocked) {
-                    lockBtn.textContent = '固定中（解除）';
-                    lockBtn.className = 'px-3 py-1.5 rounded-sm bg-cinema-gold text-black font-mono text-[11px] font-semibold hover:bg-cinema-goldLight transition-colors';
-                } else {
-                    lockBtn.textContent = '写真を固定';
-                    lockBtn.className = 'px-3 py-1.5 rounded-sm border border-cinema-gold/60 font-mono text-[11px] text-cinema-gold hover:bg-cinema-gold hover:text-black transition-colors';
-                }
+                lockBtn.textContent = isPortraitLocked ? '固定中（解除）' : '写真を固定';
             }
-
             if (selectLabel) {
-                if (isPortraitLocked) {
-                    selectLabel.classList.add('opacity-40', 'pointer-events-none');
-                } else {
-                    selectLabel.classList.remove('opacity-40', 'pointer-events-none');
-                }
+                selectLabel.classList.toggle('opacity-40', isPortraitLocked);
+                selectLabel.classList.toggle('pointer-events-none', isPortraitLocked);
             }
-
             if (fileInput) {
                 fileInput.disabled = isPortraitLocked;
-            }
-
-            if (dropZone) {
-                dropZone.dataset.locked = isPortraitLocked ? 'true' : 'false';
-            }
-        }
-
-        function setPortraitLocked(locked, saveToStorage = true) {
-            isPortraitLocked = Boolean(locked);
-            const imgEl = document.getElementById('profilePortraitImg');
-            const outputEl = document.getElementById('portraitBase64Output');
-            const noticeEl = document.getElementById('portraitNotice');
-
-            if (saveToStorage) {
-                try {
-                    localStorage.setItem(PORTRAIT_LOCK_KEY, isPortraitLocked ? 'true' : 'false');
-                    if (isPortraitLocked && imgEl && imgEl.src) {
-                        localStorage.setItem(PORTRAIT_DATA_KEY, imgEl.src);
-                        if (outputEl && !outputEl.value.trim()) {
-                            outputEl.value = imgEl.src;
-                        }
-                    }
-                } catch (e) {
-                    console.warn('Failed to save portrait lock state:', e);
-                }
-            }
-
-            updatePortraitLockUI();
-
-            if (noticeEl && saveToStorage) {
-                noticeEl.textContent = isPortraitLocked
-                    ? 'プロフィール写真を固定しました。誤操作による差し替えやプレースホルダーへの変更を防ぎます。'
-                    : 'プロフィール写真の固定を解除しました。新しい画像を選択できます。';
             }
         }
 
         function togglePortraitLock() {
-            setPortraitLocked(!isPortraitLocked, true);
-        }
-
-        function handlePortraitError(imgEl) {
-            if (!imgEl || imgEl.dataset.fallbackApplied === 'true') return;
-
-            if (isPortraitLocked) {
-                try {
-                    const savedSrc = localStorage.getItem(PORTRAIT_DATA_KEY);
-                    if (savedSrc && imgEl.src !== savedSrc) {
-                        imgEl.dataset.fallbackApplied = 'true';
-                        imgEl.src = savedSrc;
-                        return;
-                    }
-                } catch (e) {}
-                imgEl.dataset.fallbackApplied = 'true';
-                if (!imgEl.getAttribute('src')) {
-                    imgEl.src = DEFAULT_PORTRAIT_SRC;
+            isPortraitLocked = !isPortraitLocked;
+            const imgEl = document.getElementById('profilePortraitImg');
+            const noticeEl = document.getElementById('portraitNotice');
+            try {
+                localStorage.setItem(PORTRAIT_LOCK_KEY, isPortraitLocked ? 'true' : 'false');
+                if (isPortraitLocked && imgEl && imgEl.src) {
+                    localStorage.setItem(PORTRAIT_DATA_KEY, imgEl.src);
                 }
-                return;
+            } catch (e) {}
+            updatePortraitLockUI();
+            if (noticeEl) {
+                noticeEl.textContent = isPortraitLocked
+                    ? 'プロフィール写真を固定しました。'
+                    : 'プロフィール写真の固定を解除しました。';
             }
-
-            imgEl.dataset.fallbackApplied = 'true';
-            imgEl.src = 'https://placehold.co/800x1000/141417/d4af37?text=SELECT+IMG_9744_4.jpg';
         }
 
-        function setupPortraitFallback() {
+        function applyPortraitFile(file) {
+            const noticeEl = document.getElementById('portraitNotice');
             const imgEl = document.getElementById('profilePortraitImg');
             const outputEl = document.getElementById('portraitBase64Output');
-
-            try {
-                const storedLock = localStorage.getItem(PORTRAIT_LOCK_KEY);
-                const savedData = localStorage.getItem(PORTRAIT_DATA_KEY);
-                isPortraitLocked = storedLock === 'true';
-
-                if (imgEl) {
-                    if (savedData && (savedData.startsWith('data:image/') || savedData.startsWith('http'))) {
-                        imgEl.dataset.fallbackApplied = 'false';
-                        imgEl.src = savedData;
-                    } else {
-                        imgEl.src = DEFAULT_PORTRAIT_SRC;
-                    }
-                }
-                if (outputEl && savedData && savedData.startsWith('data:image/') && !outputEl.value.trim()) {
-                    outputEl.value = savedData;
-                }
-            } catch (e) {
-                isPortraitLocked = false;
-                if (imgEl) imgEl.src = DEFAULT_PORTRAIT_SRC;
-            }
-
-            updatePortraitLockUI();
-
-            if (!imgEl) return;
-            imgEl.addEventListener('error', function () {
-                handlePortraitError(imgEl);
-            });
-            if (imgEl.complete && imgEl.naturalWidth === 0) {
-                handlePortraitError(imgEl);
-            }
-        }
-
-        function openWorkModal(workKey) {
-            const work = worksData[workKey];
-            if (!work) return;
-
-            activeWorkKey = workKey;
-
-            const modal = document.getElementById('workModal');
-            const titleEl = document.getElementById('modalTitle');
-            const yearEl = document.getElementById('modalYear');
-            const roleEl = document.getElementById('modalRole');
-            const synopsisEl = document.getElementById('modalSynopsis');
-            const notesEl = document.getElementById('modalNotes');
-            const iframeEl = document.getElementById('modalVideoIframe');
-            const externalLinkEl = document.getElementById('modalYoutubeExternal');
-            const directLinkEl = document.getElementById('modalYoutubeDirectLink');
-
-            if (titleEl) titleEl.textContent = work.title;
-            if (yearEl) yearEl.textContent = work.year;
-            if (roleEl) roleEl.textContent = work.role;
-            if (synopsisEl) synopsisEl.textContent = work.synopsis;
-            if (notesEl) notesEl.textContent = work.notes;
-
-            const watchUrl = `https://www.youtube.com/watch?v=${work.youtubeId}`;
-            if (iframeEl && work.youtubeId) {
-                iframeEl.src = `https://www.youtube.com/embed/${work.youtubeId}?rel=0&playsinline=1`;
-            }
-            if (externalLinkEl && work.youtubeId) {
-                externalLinkEl.href = watchUrl;
-            }
-            if (directLinkEl && work.youtubeId) {
-                directLinkEl.href = watchUrl;
-            }
-
-            if (modal) {
-                modal.classList.remove('hidden');
-                modal.classList.add('flex');
-                document.body.style.overflow = 'hidden';
-            }
-        }
-
-        function reloadModalVideo() {
-            if (!activeWorkKey || !worksData[activeWorkKey]) return;
-            const work = worksData[activeWorkKey];
-            const iframeEl = document.getElementById('modalVideoIframe');
-            if (iframeEl && work.youtubeId) {
-                iframeEl.src = '';
-                setTimeout(() => {
-                    iframeEl.src = `https://www.youtube.com/embed/${work.youtubeId}?rel=0&playsinline=1`;
-                }, 80);
-            }
-        }
-
-        function closeWorkModal() {
-            const modal = document.getElementById('workModal');
-            const iframeEl = document.getElementById('modalVideoIframe');
-
-            activeWorkKey = null;
-
-            if (iframeEl) {
-                iframeEl.src = '';
-            }
-            if (modal) {
-                modal.classList.add('hidden');
-                modal.classList.remove('flex');
-                document.body.style.overflow = '';
-            }
-        }
-
-        function bindWorkModalEvents() {
-            const modal = document.getElementById('workModal');
-            if (modal) {
-                modal.addEventListener('click', function (event) {
-                    if (event.target === modal) {
-                        closeWorkModal();
-                    }
-                });
-            }
-
-            const dropZone = document.getElementById('portraitDropZone');
-            if (dropZone) {
-                dropZone.addEventListener('dragover', function (event) {
-                    event.preventDefault();
-                    if (!isPortraitLocked) {
-                        dropZone.classList.add('border-cinema-gold');
-                    }
-                });
-                dropZone.addEventListener('dragleave', function () {
-                    dropZone.classList.remove('border-cinema-gold');
-                });
-                dropZone.addEventListener('drop', function (event) {
-                    event.preventDefault();
-                    dropZone.classList.remove('border-cinema-gold');
-                    if (isPortraitLocked) {
-                        const noticeEl = document.getElementById('portraitNotice');
-                        if (noticeEl) {
-                            noticeEl.textContent = '現在プロフィール写真が固定されています。変更する場合は「固定中（解除）」を押してください。';
-                        }
-                        return;
-                    }
-                    const file = event.dataTransfer && event.dataTransfer.files ? event.dataTransfer.files[0] : null;
-                    applyPortraitFile(file);
-                });
-            }
-
-            document.addEventListener('keydown', function (event) {
-                if (event.key === 'Escape') {
-                    closeWorkModal();
-                }
-            });
-
-            const revealElements = document.querySelectorAll('.reveal');
-            if ('IntersectionObserver' in window) {
-                const observer = new IntersectionObserver((entries) => {
-                    entries.forEach((entry) => {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add('is-visible');
-                            observer.unobserve(entry.target);
-                        }
-                    });
-                }, { threshold: 0.1 });
-
-                revealElements.forEach((el) => observer.observe(el));
-            } else {
-                revealElements.forEach((el) => el.classList.add('is-visible'));
-            }
-        }
-
-        function copyContactEmail(email) {
-            const statusEl = document.getElementById('copyEmailStatus');
-            const labelEl = document.getElementById('copyEmailLabel');
-
-            const showCopiedFeedback = () => {
-                if (statusEl) {
-                    statusEl.textContent = `Copied: ${email}`;
-                }
-                if (labelEl) {
-                    labelEl.textContent = 'COPIED';
-                }
-                setTimeout(() => {
-                    if (statusEl) statusEl.textContent = '';
-                    if (labelEl) labelEl.textContent = 'COPY ADDRESS';
-                }, 2500);
+            if (!file || !file.type.startsWith('image/')) return;
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                const dataUrl = e.target && typeof e.target.result === 'string' ? e.target.result : '';
+                if (!dataUrl) return;
+                if (imgEl) imgEl.src = dataUrl;
+                if (outputEl) outputEl.value = dataUrl;
+                try { localStorage.setItem(PORTRAIT_DATA_KEY, dataUrl); } catch (err) {}
+                if (noticeEl) noticeEl.textContent = `「${file.name}」を読み込みました。`;
             };
+            reader.readAsDataURL(file);
+        }
 
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(email).then(showCopiedFeedback).catch(() => {
-                    fallbackCopyText(email, showCopiedFeedback);
-                });
-            } else {
-                fallbackCopyText(email, showCopiedFeedback);
-            }
+        function handlePortraitFileSelect(event) {
+            const file = event && event.target && event.target.files ? event.target.files[0] : null;
+            applyPortraitFile(file);
         }
 
         function fallbackCopyText(text, callback) {
@@ -1014,131 +739,99 @@ git push -u origin main</pre>
                 document.execCommand('copy');
                 document.body.removeChild(textarea);
                 if (typeof callback === 'function') callback();
-            } catch (e) {
-                console.error('Copy failed:', e);
-            }
-        }
-
-        function applyPortraitFile(file) {
-            const noticeEl = document.getElementById('portraitNotice');
-            const imgEl = document.getElementById('profilePortraitImg');
-            const outputEl = document.getElementById('portraitBase64Output');
-
-            if (isPortraitLocked) {
-                if (noticeEl) {
-                    noticeEl.textContent = '現在プロフィール写真が固定されています。変更する場合は「固定中（解除）」を押してください。';
-                }
-                return;
-            }
-
-            if (!file) return;
-            if (!file.type || !file.type.startsWith('image/')) {
-                if (noticeEl) noticeEl.textContent = '画像ファイル（JPG / PNG / WebP など）を選択してください。';
-                return;
-            }
-
-            const reader = new FileReader();
-            reader.onload = function (e) {
-                const dataUrl = e.target && typeof e.target.result === 'string' ? e.target.result : '';
-                if (!dataUrl) return;
-
-                if (imgEl) {
-                    imgEl.dataset.fallbackApplied = 'false';
-                    imgEl.src = dataUrl;
-                }
-                if (outputEl) {
-                    outputEl.value = dataUrl;
-                }
-                try {
-                    localStorage.setItem(PORTRAIT_DATA_KEY, dataUrl);
-                } catch (err) {}
-                if (noticeEl) {
-                    noticeEl.textContent = `「${file.name}」を読み込みました。「写真を固定」を押すと状態を保持できます。`;
-                }
-            };
-            reader.readAsDataURL(file);
-        }
-
-        function handlePortraitFileSelect(event) {
-            const file = event && event.target && event.target.files ? event.target.files[0] : null;
-            applyPortraitFile(file);
+            } catch (e) {}
         }
 
         function copyPortraitDataUrl() {
             const outputEl = document.getElementById('portraitBase64Output');
             const noticeEl = document.getElementById('portraitNotice');
             const value = outputEl ? outputEl.value.trim() : '';
-
             if (!value) {
                 if (noticeEl) noticeEl.textContent = '先に「画像ファイルを選択」から画像を読み込んでください。';
                 return;
             }
-
             fallbackCopyText(value, function () {
-                if (noticeEl) noticeEl.textContent = 'Base64文字列をコピーしました。HTMLの <img src="..."> に貼り付けて使えます。';
+                if (noticeEl) noticeEl.textContent = 'Base64文字列をコピーしました。';
             });
         }
 
-        const GITHUB_PAGES_URL_KEY = 'ym_github_pages_url_v1';
+        function openWorkModal(workKey) {
+            const work = worksData[workKey];
+            if (!work) return;
+            activeWorkKey = workKey;
+            const modal = document.getElementById('workModal');
+            document.getElementById('modalTitle').textContent = work.title;
+            document.getElementById('modalYear').textContent = work.year;
+            document.getElementById('modalRole').textContent = work.role;
+            document.getElementById('modalSynopsis').textContent = work.synopsis;
+            document.getElementById('modalNotes').textContent = work.notes;
+            const watchUrl = `https://www.youtube.com/watch?v=${work.youtubeId}`;
+            document.getElementById('modalVideoIframe').src = `https://www.youtube.com/embed/${work.youtubeId}?rel=0&playsinline=1`;
+            document.getElementById('modalYoutubeExternal').href = watchUrl;
+            document.getElementById('modalYoutubeDirectLink').href = watchUrl;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function reloadModalVideo() {
+            if (!activeWorkKey || !worksData[activeWorkKey]) return;
+            const iframeEl = document.getElementById('modalVideoIframe');
+            const id = worksData[activeWorkKey].youtubeId;
+            iframeEl.src = '';
+            setTimeout(() => {
+                iframeEl.src = `https://www.youtube.com/embed/${id}?rel=0&playsinline=1`;
+            }, 80);
+        }
+
+        function closeWorkModal() {
+            activeWorkKey = null;
+            const modal = document.getElementById('workModal');
+            document.getElementById('modalVideoIframe').src = '';
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function copyContactEmail(email) {
+            const statusEl = document.getElementById('copyEmailStatus');
+            const labelEl = document.getElementById('copyEmailLabel');
+            fallbackCopyText(email, () => {
+                if (statusEl) statusEl.textContent = `Copied: ${email}`;
+                if (labelEl) labelEl.textContent = 'COPIED';
+                setTimeout(() => {
+                    if (statusEl) statusEl.textContent = '';
+                    if (labelEl) labelEl.textContent = 'COPY ADDRESS';
+                }, 2500);
+            });
+        }
 
         function normalizePublicUrl(rawUrl) {
             const trimmed = (rawUrl || '').trim();
-            if (!trimmed) return '';
-            if (!/^https?:\/\//i.test(trimmed)) return '';
+            if (!trimmed || !/^https?:\/\//i.test(trimmed)) return '';
             try {
                 const parsed = new URL(trimmed);
-                if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') return '';
-                return parsed.toString();
+                return (parsed.protocol === 'http:' || parsed.protocol === 'https:') ? parsed.toString() : '';
             } catch (e) {
                 return '';
             }
-        }
-
-        function getEffectiveShareUrl() {
-            const inputEl = document.getElementById('githubPagesUrlInput');
-            const normalized = normalizePublicUrl(inputEl ? inputEl.value : '');
-            if (normalized) return normalized;
-
-            if (window.location && /^https?:/i.test(window.location.protocol)) {
-                return window.location.href;
-            }
-            return '';
         }
 
         function syncShareUrlUI(saveToStorage = false) {
             const inputEl = document.getElementById('githubPagesUrlInput');
             const previewEl = document.getElementById('shareUrlPreview');
             const openLinkEl = document.getElementById('openShareUrlLink');
-            const ogUrlMeta = document.getElementById('ogUrlMeta');
-            const canonicalLink = document.getElementById('canonicalLink');
-
             const rawVal = inputEl ? inputEl.value.trim() : '';
             const normalized = normalizePublicUrl(rawVal);
-
             if (saveToStorage) {
-                try {
-                    localStorage.setItem(GITHUB_PAGES_URL_KEY, rawVal);
-                } catch (e) {}
+                try { localStorage.setItem(GITHUB_PAGES_URL_KEY, rawVal); } catch (e) {}
             }
-
-            const effectiveUrl = getEffectiveShareUrl();
+            const effectiveUrl = normalized || (window.location && /^https?:/i.test(window.location.protocol) ? window.location.href : '');
             if (previewEl) {
-                if (normalized) {
-                    previewEl.textContent = `GITHUB PAGES LINK: ${normalized}`;
-                } else if (effectiveUrl) {
-                    previewEl.textContent = `CURRENT PAGE LINK: ${effectiveUrl}`;
-                } else {
-                    previewEl.textContent = 'LINK: GitHub Pages の公開URL（https://...）を入力してください';
-                }
+                previewEl.textContent = effectiveUrl ? `SHARE LINK: ${effectiveUrl}` : 'LINK: (未設定 - 公開URLを入力してください)';
             }
-
             if (openLinkEl) {
-                openLinkEl.href = effectiveUrl ? effectiveUrl : '#top';
-            }
-
-            if (normalized) {
-                if (ogUrlMeta) ogUrlMeta.setAttribute('content', normalized);
-                if (canonicalLink) canonicalLink.setAttribute('href', normalized);
+                openLinkEl.href = effectiveUrl || '#top';
             }
         }
 
@@ -1152,79 +845,54 @@ git push -u origin main</pre>
             if (window.location && /^https?:/i.test(window.location.protocol)) {
                 if (inputEl) inputEl.value = window.location.href;
                 syncShareUrlUI(true);
-                if (statusEl) {
-                    statusEl.textContent = '現在のページURLを反映しました';
-                    setTimeout(() => { statusEl.textContent = ''; }, 2500);
-                }
-            } else if (statusEl) {
-                statusEl.textContent = 'ローカル/プレビュー環境のため公開URLを手入力してください';
-                setTimeout(() => { statusEl.textContent = ''; }, 3000);
+                if (statusEl) statusEl.textContent = '現在のページURLを反映しました';
             }
         }
 
         function applyAndCopyShareUrl() {
+            const inputEl = document.getElementById('githubPagesUrlInput');
             const statusEl = document.getElementById('shareUrlStatus');
             const labelEl = document.getElementById('copyShareUrlLabel');
             syncShareUrlUI(true);
-
-            const targetUrl = getEffectiveShareUrl();
-            if (!targetUrl) {
-                if (statusEl) {
-                    statusEl.textContent = 'https:// から始まる公開URLを入力してください';
-                    setTimeout(() => { statusEl.textContent = ''; }, 3000);
-                }
+            const target = normalizePublicUrl(inputEl ? inputEl.value : '') || (window.location && /^https?:/i.test(window.location.protocol) ? window.location.href : '');
+            if (!target) {
+                if (statusEl) statusEl.textContent = 'https:// から始まるURLを入力してください';
                 return;
             }
-
-            const onCopied = () => {
-                if (statusEl) statusEl.textContent = `Copied: ${targetUrl}`;
+            fallbackCopyText(target, () => {
+                if (statusEl) statusEl.textContent = `Copied: ${target}`;
                 if (labelEl) labelEl.textContent = 'COPIED';
                 setTimeout(() => {
                     if (statusEl) statusEl.textContent = '';
                     if (labelEl) labelEl.textContent = 'COPY LINK';
                 }, 2500);
-            };
-
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(targetUrl).then(onCopied).catch(() => {
-                    fallbackCopyText(targetUrl, onCopied);
-                });
-            } else {
-                fallbackCopyText(targetUrl, onCopied);
-            }
+            });
         }
 
-        function setupShareUrlTool() {
-            const inputEl = document.getElementById('githubPagesUrlInput');
+        document.addEventListener('DOMContentLoaded', () => {
             try {
+                isPortraitLocked = localStorage.getItem(PORTRAIT_LOCK_KEY) === 'true';
+                const savedImg = localStorage.getItem(PORTRAIT_DATA_KEY);
+                const imgEl = document.getElementById('profilePortraitImg');
+                if (imgEl && savedImg) imgEl.src = savedImg;
                 const savedUrl = localStorage.getItem(GITHUB_PAGES_URL_KEY);
-                if (inputEl && savedUrl) {
-                    inputEl.value = savedUrl;
-                }
+                const urlInput = document.getElementById('githubPagesUrlInput');
+                if (urlInput && savedUrl) urlInput.value = savedUrl;
             } catch (e) {}
+            updatePortraitLockUI();
             syncShareUrlUI(false);
-        }
 
-        function copyDeployCommands() {
-            const blockEl = document.getElementById('deployCommandsBlock');
-            const labelEl = document.getElementById('copyDeployCmdLabel');
-            const statusEl = document.getElementById('deployCmdStatus');
-            const rawCmd = blockEl ? blockEl.textContent.trim() : '';
-            if (!rawCmd) return;
-
-            const onDone = () => {
-                if (labelEl) labelEl.textContent = 'COPIED';
-                if (statusEl) statusEl.textContent = 'GitHubアップロード用コマンドをコピーしました。GitHubの「Settings → Pages」で main / root を有効化してください。';
-                setTimeout(() => {
-                    if (labelEl) labelEl.textContent = 'COPY COMMANDS';
-                    if (statusEl) statusEl.textContent = '';
-                }, 3000);
-            };
-
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(rawCmd).then(onDone).catch(() => {
-                    fallbackCopyText(rawCmd, onDone);
+            const modal = document.getElementById('workModal');
+            if (modal) {
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) closeWorkModal();
                 });
-            } else {
-                fallbackCopyText(rawCmd, onDone);
             }
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closeWorkModal();
+            });
+        });
+    </script>
+    
+</body>
+</html>
